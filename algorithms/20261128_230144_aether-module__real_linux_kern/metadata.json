@@ -1,0 +1,12 @@
+{
+  "topic": "Aether-Module: Real Linux kernel, compiled to WebAssembly",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-11-28T23:01:44.341437+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
