@@ -1,0 +1,13 @@
+{
+  "topic": "Red-Black Tree with Deterministic Balance Assertions",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-01T05:01:22.258222+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
