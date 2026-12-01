@@ -1,0 +1,12 @@
+{
+  "topic": "Decoupling lock-free data structures from memory reclamation for static analysis",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-01T13:01:27.971903+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
