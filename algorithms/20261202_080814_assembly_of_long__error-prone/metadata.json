@@ -1,0 +1,12 @@
+{
+  "topic": "Assembly of long, error-prone reads using repeat graphs",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-02T08:08:14.658502+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
