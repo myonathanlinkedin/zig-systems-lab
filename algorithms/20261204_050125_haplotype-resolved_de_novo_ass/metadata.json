@@ -1,0 +1,12 @@
+{
+  "topic": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-04T05:01:25.083910+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
