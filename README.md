@@ -2,8 +2,8 @@
 > Explicit memory control, compile-time metaprogramming, and robust low-overhead algorithms. Maintained by [@myonathanlinkedin](https://github.com/myonathanlinkedin).
 
 [![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/myonathanlinkedin/zig-systems-lab/actions)
-[![Total Modules](https://img.shields.io/badge/Algorithms-71%20Production%20Builds-blue?style=for-the-badge&logo=zig)](https://github.com/myonathanlinkedin/zig-systems-lab)
-[![Unique Systems](https://img.shields.io/badge/Unique_Architectures-48%20Systems-8957e5?style=for-the-badge)](https://github.com/myonathanlinkedin/zig-systems-lab)
+[![Total Modules](https://img.shields.io/badge/Algorithms-72%20Production%20Builds-blue?style=for-the-badge&logo=zig)](https://github.com/myonathanlinkedin/zig-systems-lab)
+[![Unique Systems](https://img.shields.io/badge/Unique_Architectures-49%20Systems-8957e5?style=for-the-badge)](https://github.com/myonathanlinkedin/zig-systems-lab)
 [![Architect](https://img.shields.io/badge/Architect-@myonathanlinkedin-purple?style=for-the-badge&logo=linkedin)](https://github.com/myonathanlinkedin)
 [![Verified](https://img.shields.io/badge/Tests-100%25%20Verified-success?style=for-the-badge)](https://github.com/myonathanlinkedin/zig-systems-lab)
 [![License](https://img.shields.io/badge/License-MIT-orange?style=for-the-badge)](LICENSE)
@@ -21,8 +21,8 @@
 ### 📊 Repository Telemetry & Module Counting Methodology
 
 > **How Modules and Builds are Calculated in this Repository:**
-> - **📦 71 Production Builds:** Measures the exact number of self-contained, compilable packages inside the `algorithms/` directory. Each folder constitutes an independent build artifact complete with native source code, comprehensive unit tests, benchmarks, and metadata.
-> - **🔬 48 Unique Architectures:** Measures distinct Computer Science algorithms and data structures implemented in Zig. When algorithms undergo iterative optimization cycles, each cycle is preserved as an independent production build while tracing back to its core architecture.
+> - **📦 72 Production Builds:** Measures the exact number of self-contained, compilable packages inside the `algorithms/` directory. Each folder constitutes an independent build artifact complete with native source code, comprehensive unit tests, benchmarks, and metadata.
+> - **🔬 49 Unique Architectures:** Measures distinct Computer Science algorithms and data structures implemented in Zig. When algorithms undergo iterative optimization cycles, each cycle is preserved as an independent production build while tracing back to its core architecture.
 > - **🌐 Global Polyglot Ecosystem:** This repository is one of 14 specialized language spokes orchestrated by [`myonathanlinkedin/codes_container`](https://github.com/myonathanlinkedin/codes_container) (totaling **603 physical builds** across 14 languages). Cross-language implementations are deduplicated and cataloged in the [Master Polyglot Index](https://github.com/myonathanlinkedin/polyglot-systems-index) (**369 verified implementations** spanning **219+ foundational paradigms**).
 
 ---
@@ -31,77 +31,78 @@
 
 | # | Module / Algorithm | Category | Time Complexity | Space Complexity | Verification Driver | Source Code |
 |---|---|---|:---:|:---:|:---:|:---:|
-| 1 | **Assembly of long, error-prone reads using repeat graphs** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261202_080814_assembly_of_long__error-prone/main.zig) |
-| 2 | **Decoupling lock-free data structures from memory reclamation for static analysis** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261201_130127_decoupling_lock-free_data_stru/main.zig) |
-| 3 | **Red-Black Tree with Deterministic Balance Assertions** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261201_050122_red-black_tree_with_determinis/engine.zig) |
-| 4 | **Aether-Module: Real Linux kernel, compiled to WebAssembly** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_230144_aether-module__real_linux_kern/main.zig) |
-| 5 | **The State of Allocators in 2026 - Finally Stabilised** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_070212_the_state_of_allocators_in_202/engine.zig) |
-| 6 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 8 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_170421_thread-safe_bounded_blocking_q/engine.zig) |
-| 7 | **Lamport Logical Timestamp Synchronization Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_170125_lamport_logical_timestamp_sync/engine.zig) |
-| 8 | **High-Throughput Chronos-Buffer Ring Buffer Pattern** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261125_070156_high-throughput_chronos-buffer/main.zig) |
-| 9 | **Arctic: A Practical Lock-Free Adaptive Radix Tree** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_130245_arctic__a_practical_lock-free/main.zig) |
-| 10 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_190248_zero-copy_byte_packet_ring_buf/main.zig) |
-| 11 | **HyperLogLog Cardinality Estimation Algorithm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_150214_hyperloglog_cardinality_estima/main.zig) |
-| 12 | **A* Heuristic Pathfinding with Dynamic Obstacle Cost** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_020114_a__heuristic_pathfinding_with/engine.zig) |
-| 13 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_050247_high-throughput_aether-cache_r/engine.zig) |
-| 14 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261119_230141_high-throughput_aether-cache_r/main.zig) |
-| 15 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261118_050138_lock-free_concurrent_ring_buff/main.zig) |
-| 16 | **Custom Buddy Memory Allocation System** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261117_150306_custom_buddy_memory_allocation/engine.zig) |
-| 17 | **Debian Becomes Unresponsive after 6.1.0-55 Kernel Update** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_090251_debian_becomes_unresponsive_af/engine.zig) |
-| 18 | **Why OS Virtual Memory Paging Saved LLM Inference: The ChronosPaging Breakthrough** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_020121_why_os_virtual_memory_paging_s/main.zig) |
-| 19 | **Bytecode Virtual Machine with Stack Evaluation Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261115_010236_bytecode_virtual_machine_with/main.zig) |
-| 20 | **Why OS Virtual Memory Paging Saved LLM Inference: The AetherPaged-LLM Breakthrough** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_190242_why_os_virtual_memory_paging_s/main.zig) |
-| 21 | **Greg Kurtzer s Ginux is now a userspace kernel** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_090253_greg_kurtzer_s_ginux_is_now_a/main.zig) |
-| 22 | **Zero-Copy Parsing in Aether-Flux: nom, Bytes, and the Cost of Ownership** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261110_190239_zero-copy_parsing_in_aether-fl/main.zig) |
-| 23 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261110_140210_zero-copy_byte_packet_ring_buf/main.zig) |
-| 24 | **Dijkstra Shortest Path with Fibonacci Heap Priority Queue** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261109_110150_dijkstra_shortest_path_with_fi/main.zig) |
-| 25 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261108_190230_high-throughput_aether-cache_r/engine.zig) |
-| 26 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_230210_high-throughput_aether-cache_r/main.zig) |
-| 27 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 7 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_080127_thread-safe_bounded_blocking_q/main.zig) |
-| 28 | **A Chronos-Compiler compiler in Axiom-Interpreter, and the kernel that hung without an error** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261106_170122_a_chronos-compiler_compiler_in/main.zig) |
-| 29 | **MCP Explained: how the Model Context Protocol works** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261106_050114_mcp_explained__how_the_model_c/main.zig) |
-| 30 | **LSM-Tree MemTable and SSTable Flush Compaction Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261025_050140_lsm-tree_memtable_and_sstable/main.zig) |
-| 31 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261024_030126_lock-free_concurrent_ring_buff/engine.zig) |
-| 32 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261022_110203_memory_pool_block_allocator_wi/main.zig) |
-| 33 | **How Chronos-Kernel Handles a fork When the Parent Has Gigabytes of Memory** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_190151_how_chronos-kernel_handles_a_f/main.zig) |
-| 34 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_130132_memory_pool_block_allocator_wi/engine.zig) |
-| 35 | **Treap Randomized Binary Search Tree with Heap Priorities** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_030242_treap_randomized_binary_search/main.zig) |
-| 36 | **Engineering a Multimodal Travel Planner on a 228,060-Edge Graph** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261018_210120_engineering_a_multimodal_trave/main.zig) |
-| 37 | **CYK Parsing Algorithm for Context-Free Grammars** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261017_170132_cyk_parsing_algorithm_for_cont/main.zig) |
-| 38 | **CYK Parsing Algorithm for Context-Free Grammars** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261016_072155_cyk_parsing_algorithm_for_cont/main.zig) |
-| 39 | **Understanding NVIDIA Grace-Blackwell Unified Memory Through Placement-Controlled** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261015_070136_understanding_nvidia_grace-bla/main.zig) |
-| 40 | **The DelightQL Query Language** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261014_190112_the_delightql_query_language/engine.zig) |
-| 41 | **Constructive Arboricity in Almost-Linear Time for Dense Graphs** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_190129_constructive_arboricity_in_alm/main.zig) |
-| 42 | **Deterministic Girth Approximation in Weighted Undirected Graphs** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_030110_deterministic_girth_approximat/main.zig) |
-| 43 | **High-Throughput Order Gateway Matching Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_151503_trading_gateway_order_engine/main.zig) |
-| 44 | **Actor Model Mailbox Concurrency Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_111406_actor_model_concurrency_dispatcher/main.zig) |
-| 45 | **Actor Model Mailbox Concurrency Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_111203_actor_model_concurrency_dispatcher/main.zig) |
-| 46 | **Self-Balancing AVL Tree with Full Rotation Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_020505_self-balancing_avl_tree_with_f/main.zig) |
-| 47 | **Count-Min Sketch Heavy Hitters Frequency Estimator** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_020200_count-min_sketch_heavy_hitters/main.zig) |
-| 48 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 6 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_200223_thread-safe_bounded_blocking_q/main.zig) |
-| 49 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 5 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_190703_thread-safe_bounded_blocking_q/main.zig) |
-| 50 | **CYK Parsing Algorithm for Context-Free Grammars** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_183043_cyk_parsing_algorithm_for_cont/main.zig) |
-| 51 | **Kruskal Minimum Spanning Tree with Disjoint-Set Union** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_120930_kruskal_minimum_spanning_tree/engine.zig) |
-| 52 | **Hopcroft-Karp Bipartite Matching Algorithm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_090710_hopcroft-karp_bipartite_matchi/engine.zig) |
-| 53 | **Singular Value Decomposition (SVD) for Low-Rank Approximation** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_161558_singular_value_decomposition/main.zig) |
-| 54 | **Cuckoo Filter High-Efficiency Deletion Structure** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_155439_cuckoo_filter_high-efficiency/main.zig) |
-| 55 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 4 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_145755_thread-safe_bounded_blocking_q/main.zig) |
-| 56 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_134655_zero-copy_byte_packet_ring_buf/engine.zig) |
-| 57 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_124500_lock-free_concurrent_ring_buff/main.zig) |
-| 58 | **Continuation Passing Coroutine State Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261008_160225_continuation_passing_coroutine_engine/main.zig) |
-| 59 | **Linear Scan Register Allocation Algorithm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261008_134847_linear_scan_register_allocator/engine.zig) |
-| 60 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 3 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261007_104115_thread-safe_bounded_blocking_q/core.zig) |
-| 61 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 2 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_233605_thread-safe_bounded_blocking_q/main.zig) |
-| 62 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_185333_lock-free_concurrent_ring_buff/engine.zig) |
-| 63 | **Copy-on-Write Vector Memory Buffer Management** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_181856_copy-on-write_vector_memory_bu/main.zig) |
-| 64 | **Huffman Coding Lossless Compression and Decompression** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_101807_huffman_coding_lossless_compre/main.zig) |
-| 65 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 1 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_054052_thread-safe_bounded_blocking_q/main.zig) |
-| 66 | **Bounded Space Random Walks and Graph Connectivity Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_053101_approximating_random_walks_in/core.zig) |
-| 67 | **Hybrid Classical State Optimization and Matrix Acceleration Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_043033_hybrid_classical-quantum_solut/engine.zig) |
-| 68 | **Cuckoo Filter High-Efficiency Deletion Structure** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_003450_cuckoo_filter_high-efficiency/main.zig) |
-| 69 | **Cuckoo Filter High-Efficiency Deletion Structure** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_003207_cuckoo_filter_high-efficiency/engine.zig) |
-| 70 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_063147_zero-copy_byte_packet_ring_buf/main.zig) |
-| 71 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_054920_memory_pool_block_allocator_wi/main.zig) |
+| 1 | **Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261204_050125_haplotype-resolved_de_novo_ass/core.zig) |
+| 2 | **Assembly of long, error-prone reads using repeat graphs** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261202_080814_assembly_of_long__error-prone/core.zig) |
+| 3 | **Decoupling lock-free data structures from memory reclamation for static analysis** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261201_130127_decoupling_lock-free_data_stru/core.zig) |
+| 4 | **Red-Black Tree with Deterministic Balance Assertions** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261201_050122_red-black_tree_with_determinis/engine.zig) |
+| 5 | **Aether-Module: Real Linux kernel, compiled to WebAssembly** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_230144_aether-module__real_linux_kern/core.zig) |
+| 6 | **The State of Allocators in 2026 - Finally Stabilised** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261128_070212_the_state_of_allocators_in_202/engine.zig) |
+| 7 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 8 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_170421_thread-safe_bounded_blocking_q/engine.zig) |
+| 8 | **Lamport Logical Timestamp Synchronization Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261126_170125_lamport_logical_timestamp_sync/engine.zig) |
+| 9 | **High-Throughput Chronos-Buffer Ring Buffer Pattern** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261125_070156_high-throughput_chronos-buffer/core.zig) |
+| 10 | **Arctic: A Practical Lock-Free Adaptive Radix Tree** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261124_130245_arctic__a_practical_lock-free/core.zig) |
+| 11 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_190248_zero-copy_byte_packet_ring_buf/core.zig) |
+| 12 | **HyperLogLog Cardinality Estimation Algorithm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_150214_hyperloglog_cardinality_estima/core.zig) |
+| 13 | **A* Heuristic Pathfinding with Dynamic Obstacle Cost** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261123_020114_a__heuristic_pathfinding_with/engine.zig) |
+| 14 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261120_050247_high-throughput_aether-cache_r/engine.zig) |
+| 15 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261119_230141_high-throughput_aether-cache_r/core.zig) |
+| 16 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 4 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261118_050138_lock-free_concurrent_ring_buff/core.zig) |
+| 17 | **Custom Buddy Memory Allocation System** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261117_150306_custom_buddy_memory_allocation/engine.zig) |
+| 18 | **Debian Becomes Unresponsive after 6.1.0-55 Kernel Update** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_090251_debian_becomes_unresponsive_af/engine.zig) |
+| 19 | **Why OS Virtual Memory Paging Saved LLM Inference: The ChronosPaging Breakthrough** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261116_020121_why_os_virtual_memory_paging_s/core.zig) |
+| 20 | **Bytecode Virtual Machine with Stack Evaluation Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261115_010236_bytecode_virtual_machine_with/core.zig) |
+| 21 | **Why OS Virtual Memory Paging Saved LLM Inference: The AetherPaged-LLM Breakthrough** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_190242_why_os_virtual_memory_paging_s/core.zig) |
+| 22 | **Greg Kurtzer s Ginux is now a userspace kernel** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261111_090253_greg_kurtzer_s_ginux_is_now_a/core.zig) |
+| 23 | **Zero-Copy Parsing in Aether-Flux: nom, Bytes, and the Cost of Ownership** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261110_190239_zero-copy_parsing_in_aether-fl/core.zig) |
+| 24 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261110_140210_zero-copy_byte_packet_ring_buf/core.zig) |
+| 25 | **Dijkstra Shortest Path with Fibonacci Heap Priority Queue** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261109_110150_dijkstra_shortest_path_with_fi/core.zig) |
+| 26 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261108_190230_high-throughput_aether-cache_r/engine.zig) |
+| 27 | **High-Throughput Aether-Cache Ring Buffer Pattern** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_230210_high-throughput_aether-cache_r/core.zig) |
+| 28 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 7 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261107_080127_thread-safe_bounded_blocking_q/core.zig) |
+| 29 | **A Chronos-Compiler compiler in Axiom-Interpreter, and the kernel that hung without an error** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261106_170122_a_chronos-compiler_compiler_in/core.zig) |
+| 30 | **MCP Explained: how the Model Context Protocol works** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261106_050114_mcp_explained__how_the_model_c/core.zig) |
+| 31 | **LSM-Tree MemTable and SSTable Flush Compaction Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261025_050140_lsm-tree_memtable_and_sstable/core.zig) |
+| 32 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 3 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261024_030126_lock-free_concurrent_ring_buff/engine.zig) |
+| 33 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261022_110203_memory_pool_block_allocator_wi/core.zig) |
+| 34 | **How Chronos-Kernel Handles a fork When the Parent Has Gigabytes of Memory** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_190151_how_chronos-kernel_handles_a_f/core.zig) |
+| 35 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_130132_memory_pool_block_allocator_wi/engine.zig) |
+| 36 | **Treap Randomized Binary Search Tree with Heap Priorities** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261020_030242_treap_randomized_binary_search/core.zig) |
+| 37 | **Engineering a Multimodal Travel Planner on a 228,060-Edge Graph** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261018_210120_engineering_a_multimodal_trave/core.zig) |
+| 38 | **CYK Parsing Algorithm for Context-Free Grammars** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261017_170132_cyk_parsing_algorithm_for_cont/core.zig) |
+| 39 | **CYK Parsing Algorithm for Context-Free Grammars** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261016_072155_cyk_parsing_algorithm_for_cont/core.zig) |
+| 40 | **Understanding NVIDIA Grace-Blackwell Unified Memory Through Placement-Controlled** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261015_070136_understanding_nvidia_grace-bla/core.zig) |
+| 41 | **The DelightQL Query Language** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261014_190112_the_delightql_query_language/engine.zig) |
+| 42 | **Constructive Arboricity in Almost-Linear Time for Dense Graphs** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_190129_constructive_arboricity_in_alm/core.zig) |
+| 43 | **Deterministic Girth Approximation in Weighted Undirected Graphs** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261013_030110_deterministic_girth_approximat/core.zig) |
+| 44 | **High-Throughput Order Gateway Matching Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_151503_trading_gateway_order_engine/core.zig) |
+| 45 | **Actor Model Mailbox Concurrency Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 2 of 2</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_111406_actor_model_concurrency_dispatcher/core.zig) |
+| 46 | **Actor Model Mailbox Concurrency Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 1 of 2</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_111203_actor_model_concurrency_dispatcher/core.zig) |
+| 47 | **Self-Balancing AVL Tree with Full Rotation Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_020505_self-balancing_avl_tree_with_f/core.zig) |
+| 48 | **Count-Min Sketch Heavy Hitters Frequency Estimator** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261011_020200_count-min_sketch_heavy_hitters/core.zig) |
+| 49 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 6 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_200223_thread-safe_bounded_blocking_q/core.zig) |
+| 50 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 5 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_190703_thread-safe_bounded_blocking_q/core.zig) |
+| 51 | **CYK Parsing Algorithm for Context-Free Grammars** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_183043_cyk_parsing_algorithm_for_cont/core.zig) |
+| 52 | **Kruskal Minimum Spanning Tree with Disjoint-Set Union** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_120930_kruskal_minimum_spanning_tree/engine.zig) |
+| 53 | **Hopcroft-Karp Bipartite Matching Algorithm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261010_090710_hopcroft-karp_bipartite_matchi/engine.zig) |
+| 54 | **Singular Value Decomposition (SVD) for Low-Rank Approximation** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_161558_singular_value_decomposition/core.zig) |
+| 55 | **Cuckoo Filter High-Efficiency Deletion Structure** <br/><sub>🔄 Iterative Optimization Cycle 3 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_155439_cuckoo_filter_high-efficiency/core.zig) |
+| 56 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 4 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_145755_thread-safe_bounded_blocking_q/core.zig) |
+| 57 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_134655_zero-copy_byte_packet_ring_buf/engine.zig) |
+| 58 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 2 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261009_124500_lock-free_concurrent_ring_buff/core.zig) |
+| 59 | **Continuation Passing Coroutine State Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261008_160225_continuation_passing_coroutine_engine/core.zig) |
+| 60 | **Linear Scan Register Allocation Algorithm** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261008_134847_linear_scan_register_allocator/engine.zig) |
+| 61 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 3 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261007_104115_thread-safe_bounded_blocking_q/core.zig) |
+| 62 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 2 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_233605_thread-safe_bounded_blocking_q/core.zig) |
+| 63 | **Lock-Free Concurrent Ring Buffer Data Structure** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_185333_lock-free_concurrent_ring_buff/engine.zig) |
+| 64 | **Copy-on-Write Vector Memory Buffer Management** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_181856_copy-on-write_vector_memory_bu/core.zig) |
+| 65 | **Huffman Coding Lossless Compression and Decompression** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_101807_huffman_coding_lossless_compre/core.zig) |
+| 66 | **Thread-Safe Bounded Blocking Queue with Condition Variables** <br/><sub>🔄 Iterative Optimization Cycle 1 of 8</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_054052_thread-safe_bounded_blocking_q/core.zig) |
+| 67 | **Bounded Space Random Walks and Graph Connectivity Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_053101_approximating_random_walks_in/core.zig) |
+| 68 | **Hybrid Classical State Optimization and Matrix Acceleration Engine** | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_043033_hybrid_classical-quantum_solut/engine.zig) |
+| 69 | **Cuckoo Filter High-Efficiency Deletion Structure** <br/><sub>🔄 Iterative Optimization Cycle 2 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_003450_cuckoo_filter_high-efficiency/core.zig) |
+| 70 | **Cuckoo Filter High-Efficiency Deletion Structure** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261006_003207_cuckoo_filter_high-efficiency/engine.zig) |
+| 71 | **Zero-Copy Byte Packet Ring Buffer Dispatcher** <br/><sub>🔄 Iterative Optimization Cycle 1 of 4</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_063147_zero-copy_byte_packet_ring_buf/main.zig) |
+| 72 | **Memory Pool Block Allocator with Free List** <br/><sub>🔄 Iterative Optimization Cycle 1 of 3</sub> | zig | $O(\log N)$ | $O(N)$ | ✅ Verified | [View Module ↗](algorithms/20261005_054920_memory_pool_block_allocator_wi/main.zig) |
 
 ---
 
@@ -130,4 +131,4 @@ zig build test
 
 ---
 
-<sub>⚡ *Automated Sync & Dynamic Verification Engine by [@myonathanlinkedin](https://github.com/myonathanlinkedin) • Last Synced: 2026-12-02 08:08 UTC*</sub>
+<sub>⚡ *Automated Sync & Dynamic Verification Engine by [@myonathanlinkedin](https://github.com/myonathanlinkedin) • Last Synced: 2026-12-04 05:01 UTC*</sub>
