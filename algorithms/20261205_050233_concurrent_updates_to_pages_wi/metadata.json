@@ -1,0 +1,12 @@
+{
+  "topic": "Concurrent updates to pages with fixed-size rows using lock-free algorithms",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-05T05:02:33.967424+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
