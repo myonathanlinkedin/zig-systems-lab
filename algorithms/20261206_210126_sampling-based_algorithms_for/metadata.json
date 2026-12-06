@@ -1,0 +1,12 @@
+{
+  "topic": "Sampling-based algorithms for optimal motion planning",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-06T21:01:26.704263+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
