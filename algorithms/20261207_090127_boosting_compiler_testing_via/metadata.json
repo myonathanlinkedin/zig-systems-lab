@@ -1,0 +1,13 @@
+{
+  "topic": "Boosting Compiler Testing via Compiler Optimization Exploration",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-07T09:01:27.284997+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
