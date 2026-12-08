@@ -1,0 +1,12 @@
+{
+  "topic": "Adaptive Radix Tree (ART) Prefix-Compressed In-Memory Index",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-08T17:03:50.685973+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
