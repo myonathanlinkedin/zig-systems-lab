@@ -1,0 +1,13 @@
+{
+  "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-09T02:02:55.607051+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
