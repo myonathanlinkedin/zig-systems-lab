@@ -1,0 +1,12 @@
+{
+  "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-10T05:02:28.349344+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
