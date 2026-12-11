@@ -1,0 +1,13 @@
+{
+  "topic": "Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-11T11:02:29.387529+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
