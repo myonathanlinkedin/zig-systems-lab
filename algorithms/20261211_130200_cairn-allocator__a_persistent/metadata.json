@@ -1,0 +1,13 @@
+{
+  "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-11T13:02:00.928127+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
