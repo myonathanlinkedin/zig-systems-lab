@@ -1,0 +1,12 @@
+{
+  "topic": "Lock-free Data Structures for Data Stream Processing",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-13T17:01:42.359454+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
