@@ -1,0 +1,12 @@
+{
+  "topic": "Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-16T05:01:38.080568+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
