@@ -1,0 +1,13 @@
+{
+  "topic": "Boundary-independent shortest path integration algorithm for planar pressure reconstruction",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-16T21:02:05.204898+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
