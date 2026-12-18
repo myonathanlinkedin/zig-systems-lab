@@ -1,0 +1,13 @@
+{
+  "topic": "SysWeaver: Mining User-space Utilities for Kernel Fuzzing",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-18T21:01:31.160702+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "types.zig",
+    "engine.zig",
+    "main.zig"
+  ]
+}
