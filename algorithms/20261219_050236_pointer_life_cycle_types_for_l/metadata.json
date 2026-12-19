@@ -1,0 +1,12 @@
+{
+  "topic": "Pointer life cycle types for lock-free data structures with memory reclamation",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-19T05:02:36.056682+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
