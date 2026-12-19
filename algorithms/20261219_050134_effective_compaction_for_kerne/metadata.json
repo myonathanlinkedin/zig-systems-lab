@@ -1,0 +1,12 @@
+{
+  "topic": "Effective Compaction for Kernel Memory Allocator Using Workload Distribution",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-19T05:01:34.707312+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
