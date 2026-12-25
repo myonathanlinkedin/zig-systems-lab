@@ -1,0 +1,12 @@
+{
+  "topic": "Research of Register Pressure Aware Loop Unrolling Optimizations for Compiler",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-25T01:01:49.951976+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
