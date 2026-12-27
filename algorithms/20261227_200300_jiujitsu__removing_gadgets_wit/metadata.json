@@ -1,0 +1,12 @@
+{
+  "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-27T20:03:00.556856+00:00",
+  "source_file": "types.zig",
+  "files": [
+    "types.zig",
+    "engine.zig"
+  ]
+}
