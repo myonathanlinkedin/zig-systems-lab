@@ -1,0 +1,12 @@
+{
+  "topic": "A Uniform Polynomial Kernel for Interval Edge Deletion, Completion, and Editing",
+  "language": "Zig",
+  "extension": ".zig",
+  "category": "zig",
+  "timestamp_utc": "2026-12-31T23:02:35.535612+00:00",
+  "source_file": "main.zig",
+  "files": [
+    "core.zig",
+    "main.zig"
+  ]
+}
